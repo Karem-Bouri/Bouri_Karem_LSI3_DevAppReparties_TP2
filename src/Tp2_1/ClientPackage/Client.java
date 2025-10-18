@@ -22,13 +22,13 @@ public class Client {
 
                 if (input.equalsIgnoreCase("exit")) break;
 
-                // Validation syntaxique côté client
+
                 if (!input.matches("\\s*\\d+(\\.\\d+)?\\s*[+\\-*/]\\s*\\d+(\\.\\d+)?\\s*")) {
                     System.out.println("Erreur : syntaxe incorrecte. Format attendu : nombre opérateur nombre");
                     continue;
                 }
 
-                out.println(input); // envoie vers serveur
+                out.println(input);
                 String response = in.readLine();
                 System.out.println("Réponse du serveur : " + response);
             }
